@@ -49,6 +49,8 @@ const NAME = "XAICG";
 const FULL_NAME = "X AI Comment/Reply Generator for Twitter";
 const MAKER = "Unique Labs";
 const MAKER_URL = "https://uniquelabs.org";
+const DEVELOPER = "Shahriar Ahmed";
+const DEVELOPER_URL = "https://www.shahriarahmed.net";
 const SHARE_IMAGE = "/assets/og.png"; // 1200 x 630
 // Every page that offers the extension says the same about it.
 const PITCH = "Free forever, with no limit and no sign-up.";
@@ -228,7 +230,7 @@ function footer() {
       <div class="footer-cols">
         <div class="footer-about">
           <a class="logo" href="/"><img src="/favicon.svg" width="28" height="28" alt=""><span>${NAME}</span></a>
-          <p>${FULL_NAME}. A product of <a href="${MAKER_URL}" rel="noopener">${MAKER}</a>, developed by Shahriar Ahmed.</p>
+          <p>${FULL_NAME}. A product of <a href="${MAKER_URL}" rel="noopener">${MAKER}</a>, developed by <a href="${DEVELOPER_URL}" rel="noopener">${DEVELOPER}</a>.</p>
           <a class="btn primary small" data-link="store" href="/#free">Add to Chrome</a>
         </div>
         ${columns.join("\n        ")}

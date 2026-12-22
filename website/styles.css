@@ -1834,8 +1834,10 @@ html:not(.js) .toast {
 .footer a:not(.btn):not(.logo):hover {
   color: var(--white);
 }
-.footer-about p a:not(.btn) {
+.footer .footer-about p a:not(.btn) {
   color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .legal {
   display: flex;
